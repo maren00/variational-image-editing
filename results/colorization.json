@@ -1,0 +1,100 @@
+{
+  "photos": {
+    "coffee": {
+      "scribbled_fraction": 0.0594125,
+      "gray input": {
+        "psnr": 14.238634953605567,
+        "chroma_rmse": 0.1665424753781347
+      },
+      "quadratic": {
+        "psnr": 26.88436206979815,
+        "chroma_rmse": 0.038756693390696186
+      },
+      "pure TV": {
+        "psnr": 27.193096785730116,
+        "chroma_rmse": 0.03596408806485963
+      },
+      "Huber-TV": {
+        "psnr": 26.502020313638496,
+        "chroma_rmse": 0.03964708374175145
+      }
+    },
+    "chelsea": {
+      "scribbled_fraction": 0.06835920177383592,
+      "gray input": {
+        "psnr": 19.42553241176031,
+        "chroma_rmse": 0.08706522855327041
+      },
+      "quadratic": {
+        "psnr": 32.479446273110376,
+        "chroma_rmse": 0.018050869377104328
+      },
+      "pure TV": {
+        "psnr": 30.94789013300352,
+        "chroma_rmse": 0.02133012035815112
+      },
+      "Huber-TV": {
+        "psnr": 32.820938743230656,
+        "chroma_rmse": 0.017547593031128014
+      }
+    },
+    "rocket": {
+      "scribbled_fraction": 0.060630122950819675,
+      "gray input": {
+        "psnr": 22.228728344160047,
+        "chroma_rmse": 0.055193004888116175
+      },
+      "quadratic": {
+        "psnr": 26.925485884362924,
+        "chroma_rmse": 0.03282787316629596
+      },
+      "pure TV": {
+        "psnr": 26.524488746635754,
+        "chroma_rmse": 0.03413920252468479
+      },
+      "Huber-TV": {
+        "psnr": 27.303509760422948,
+        "chroma_rmse": 0.03142213800616471
+      }
+    }
+  },
+  "systems_coffee": {
+    "average": {
+      "psnr": 26.88436206979815,
+      "chroma_rmse": 0.038756693390696186
+    },
+    "least_squares": {
+      "psnr": 27.171797354133673,
+      "chroma_rmse": 0.03712948245097877
+    },
+    "laplacian": {
+      "psnr": 26.47737973821637,
+      "chroma_rmse": 0.03977808920371351
+    }
+  },
+  "solvers": {
+    "unknowns": 14826,
+    "tolerance": 1e-06,
+    "max_iterations": 2000,
+    "jacobi": {
+      "iterations": 2000,
+      "converged": false,
+      "final_residual": 0.0007268934934267968
+    },
+    "gauss_seidel": {
+      "iterations": 2000,
+      "converged": false,
+      "final_residual": 0.00019833737054961254
+    },
+    "cg": {
+      "iterations": 324,
+      "converged": true,
+      "final_residual": 9.628524085911666e-07
+    },
+    "amg_cg": {
+      "iterations": 24,
+      "converged": true,
+      "final_residual": 8.196501716611357e-07
+    }
+  }
+}

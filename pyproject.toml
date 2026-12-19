@@ -1,0 +1,21 @@
+[project]
+name = "varedit"
+version = "0.1.0"
+description = "Variational image editing: colorization, in-painting, Poisson editing and Chan-Vese segmentation"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy>=1.12", "pillow", "matplotlib", "scikit-image", "tqdm"]
+
+[project.optional-dependencies]
+amg = ["pyamg"]
+dev = ["pytest", "jupyter"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["varedit*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

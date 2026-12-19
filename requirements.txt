@@ -1,0 +1,9 @@
+numpy
+scipy>=1.12
+pillow
+matplotlib
+scikit-image
+tqdm
+pytest
+# algebraic multigrid solvers ("amg", "amg_cg"); optional
+pyamg

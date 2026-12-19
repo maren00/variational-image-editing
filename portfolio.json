@@ -1,0 +1,17 @@
+{
+  "title": "Variational Image Editing",
+  "slug": "variational-image-editing",
+  "tagline": "Colorization, in-painting, Poisson editing and segmentation as energy minimization, with the solvers behind them",
+  "category": "Computer vision",
+  "tags": ["optimization", "variational methods", "image colorization", "inpainting", "poisson image editing", "image segmentation", "total variation", "sparse linear systems"],
+  "tech": ["Python", "NumPy", "SciPy", "PyAMG", "scikit-image", "Matplotlib", "pytest"],
+  "highlights": [
+    "Reimplements Levin et al. (2004) colorization and matches the authors' code within 1 gray level out of 255 on four test inputs",
+    "Adds a Huber total variation model solved with the Chambolle-Pock primal-dual algorithm",
+    "Chan-Vese segmentation reaches 99.7% accuracy on a synthetic noisy image where Otsu thresholding reaches 65.2%"
+  ],
+  "hero_image": "assets/hero.png",
+  "year": 2026,
+  "team_size": 4,
+  "featured": true
+}

@@ -1,0 +1,70 @@
+{
+  "photo": {
+    "missing_fraction": 0.0791168212890625,
+    "harmonic": 24.150386180213314,
+    "biharmonic": 26.22606129327776,
+    "linear prediction": 18.004467396038965
+  },
+  "texture": {
+    "missing_fraction": 0.1820068359375,
+    "harmonic": 14.919017701070054,
+    "biharmonic": 14.488217748627907,
+    "linear prediction": 267.1426572153335
+  },
+  "random_samples": {
+    "0.01": {
+      "harmonic": 21.616395782388246,
+      "biharmonic": 21.273229462771198
+    },
+    "0.03": {
+      "harmonic": 23.89130768580487,
+      "biharmonic": 24.03669227079571
+    },
+    "0.10": {
+      "harmonic": 26.77678009130849,
+      "biharmonic": 27.403840575912824
+    },
+    "0.30": {
+      "harmonic": 30.640488128088577,
+      "biharmonic": 31.21943197657888
+    }
+  },
+  "iterations_to_1e-8": {
+    "unknowns": 5185,
+    "Jacobi": 1046,
+    "steepest descent": 1064,
+    "conjugate gradient": 94
+  },
+  "hole_scaling": {
+    "widths": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "iterations_to_1e-6": {
+      "Jacobi": [
+        202,
+        674,
+        2329,
+        8192
+      ],
+      "conjugate gradient": [
+        22,
+        43,
+        84,
+        161
+      ]
+    },
+    "condition_number": [
+      32.16343747752635,
+      116.46119157748763,
+      440.6885603836562,
+      1711.6613758257863
+    ],
+    "log_log_slope": {
+      "Jacobi": 1.7814255694773622,
+      "conjugate gradient": 0.9580508446508618
+    }
+  }
+}

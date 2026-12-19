@@ -1,0 +1,55 @@
+{
+  "different_means": {
+    "otsu": 0.65216064453125,
+    "chan_vese_means": 0.99700927734375
+  },
+  "different_variances": {
+    "chan_vese_means": 0.507354736328125,
+    "chan_vese_gaussian": 0.992340087890625
+  },
+  "time_step_accuracy": {
+    "explicit, dt=0.5": {
+      "accuracy": 0.99444580078125,
+      "label_changes_last_20_it": 23
+    },
+    "explicit, dt=5": {
+      "accuracy": 0.9900360107421875,
+      "label_changes_last_20_it": 426
+    },
+    "explicit, dt=50": {
+      "accuracy": 0.5999603271484375,
+      "label_changes_last_20_it": 3448
+    },
+    "semi-implicit, dt=0.5": {
+      "accuracy": 0.8520660400390625,
+      "label_changes_last_20_it": 257
+    },
+    "semi-implicit, dt=5": {
+      "accuracy": 0.9893798828125,
+      "label_changes_last_20_it": 7
+    },
+    "semi-implicit, dt=50": {
+      "accuracy": 0.9893798828125,
+      "label_changes_last_20_it": 3
+    }
+  },
+  "coins_found_of_24": {
+    "raw": 21,
+    "flattened": 24
+  },
+  "disks": {
+    "level set, circle": {
+      "energy": 375.99483611908363,
+      "components": 1
+    },
+    "level set, checkerboard": {
+      "energy": 257.0594178234277,
+      "components": 11
+    },
+    "convex relaxation": {
+      "energy": 246.15233458475345,
+      "components": 11
+    },
+    "final_duality_gap": 0.00043128771085321205
+  }
+}

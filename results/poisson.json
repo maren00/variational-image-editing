@@ -1,0 +1,32 @@
+{
+  "seam_jump": {
+    "naive": 0.15524163096296925,
+    "feathered": 0.03344722719000517,
+    "poisson": 0.041903217351877096,
+    "destination": 0.04722844154963023
+  },
+  "relit_copy_rmse": {
+    "offset and ramp": {
+      "naive": 0.35239291184151417,
+      "poisson": 0.0003317017162435092
+    },
+    "gain 0.7, offset and ramp": {
+      "naive": 0.2211112616520793,
+      "poisson": 0.03564432130588307
+    }
+  },
+  "highlights_p99": {
+    "before": 0.7390313333333332,
+    "after": 0.4324058034326919
+  },
+  "tile_border_jump": {
+    "naive": {
+      "border": 0.11273534289337626,
+      "elsewhere": 0.012918054412490023
+    },
+    "seamless": {
+      "border": 0.019098027191695868,
+      "elsewhere": 0.012962840053444205
+    }
+  }
+}
